@@ -1,5 +1,17 @@
 {
- "sheds": {},
+ "sheds": {
+  "Layer 1": {
+   "shed": "Layer 1",
+   "batchNumber": "26TC1",
+   "startDate": "2026-04-10",
+   "initialHens": 33048,
+   "cullDate": "",
+   "culledHens": "",
+   "updatedAt": "2026-12-12T08:05:22.582Z",
+   "_at": "2026-12-12T08:05:22.582Z",
+   "_by": "admin"
+  }
+ },
  "prices": {},
  "cap": {},
  "vacc": {},

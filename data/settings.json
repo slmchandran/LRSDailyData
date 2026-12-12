@@ -102,6 +102,48 @@
     "m": []
    },
    "gone": {},
+   "ph": [
+    {
+     "k": "chick",
+     "n": "Chick Feed Formula",
+     "w": [
+      1,
+      10
+     ]
+    },
+    {
+     "k": "dev",
+     "n": "Grower Feed Formula",
+     "w": [
+      11,
+      16
+     ]
+    },
+    {
+     "k": "p1",
+     "n": "Phase 1 Feed Formula",
+     "w": [
+      25,
+      45
+     ]
+    },
+    {
+     "k": "p2",
+     "n": "Phase 2 Feed Formula",
+     "w": [
+      60,
+      75
+     ]
+    },
+    {
+     "k": "p3",
+     "n": "Phase 3 Feed Formula",
+     "w": [
+      75,
+      null
+     ]
+    }
+   ],
    "w": {
     "chick": [
      1,
@@ -124,7 +166,7 @@
      null
     ]
    },
-   "_at": "2026-12-12T09:24:37.502Z",
+   "_at": "2026-12-12T11:18:52.852Z",
    "_by": "admin"
   },
   "h20261212092437508": {

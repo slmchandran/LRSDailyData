@@ -124,5 +124,14 @@
   "nklSrc": "auto",
   "_by": "auto-rates",
   "_at": "2026-12-16T10:30:55.756Z"
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "nepa": 5.85,
+  "nepaSrc": "auto",
+  "nkl": 5.85,
+  "nklSrc": "auto",
+  "_by": "auto-rates",
+  "_at": "2026-12-17T10:30:56.373Z"
  }
 }

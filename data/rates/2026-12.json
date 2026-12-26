@@ -205,5 +205,12 @@
   "_by": "admin",
   "nkl": 6,
   "nklSrc": "auto"
+ },
+ "2026-12-26": {
+  "date": "2026-12-26",
+  "nepa": 5.3,
+  "nepaSrc": "auto",
+  "_by": "auto-rates",
+  "_at": "2026-12-26T10:30:57.486Z"
  }
 }
